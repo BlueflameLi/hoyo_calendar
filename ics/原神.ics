@@ -177,4 +177,24 @@ DESCRIPTION:活动结束\n「砺行修远」：勤修馈赠
 LOCATION:原神-活动
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:「风之歌与花之名」活动：参与获取活动专属武器
+ 「双手剑·炎烈狮牙」
+DTSTART;TZID=Asia/Shanghai:20261231T100000
+UID:bc7497ef@hoyo_calendar
+DESCRIPTION:「风之歌与花之名」活动：参与获取活动专属
+ 武器「双手剑·炎烈狮牙」
+LOCATION:原神-活动
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:「风之歌与花之名」活动：参与获取活动专属武器
+ 「双手剑·炎烈狮牙」结束
+DTSTART;TZID=Asia/Shanghai:20270118T035959
+UID:518c68b2@hoyo_calendar
+DESCRIPTION:活动结束\n「风之歌与花之名」活动：参与获取
+ 活动专属武器「双手剑·炎烈狮牙」
+LOCATION:原神-活动
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
